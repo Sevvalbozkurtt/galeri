@@ -21,3 +21,10 @@ PHP ve MySQL ile yapılmış araba galerisi uygulaması.
 
 ## Testler
 ![Test sonuçları](testler.png)
+
+## Kontrol Listesi
+- [x] Tüm dosyalar GitHub'da
+- [x] arabalar.json depoda
+- [x] db.ornek.php var, gerçek şifre yok
+- [x] Testler çalışıyor, ekran görüntüsü eklendi
+- [x] Depo herkese açık
